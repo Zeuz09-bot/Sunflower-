@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Love",
+  "description": "A romantic birthday keepsake featuring an interactive heart made of I love you in many languages, a wax-seal birthday letter, a photo gallery, and a wish celebration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
